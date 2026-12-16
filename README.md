@@ -53,29 +53,29 @@
 
 | Field | Details |
 |---|---|
-| **📁 Repo** | [CityReportFix](https://github.com/Binary-1001/CityReportFix) |
-| **📝 Description** | Cityreportfix project |
-| **💻 Language** | Python |
+| **📁 Repo** | [AI-Data-Engineering-Capstone](https://github.com/Binary-1001/AI-Data-Engineering-Capstone) |
+| **📝 Description** | A data engineering / science project |
+| **💻 Language** | — |
 | **🏷️ Topics** | — |
 | **⭐ Stars** | 0 |
 | **🍴 Forks** | 0 |
 | **🐛 Open Issues** | 0 |
-| **📦 Repo Size** | 25 KB |
-| **📊 Commits** | 7+ |
-| **🕒 Last Active** | 85 days ago (20 Sep 2026) |
+| **📦 Repo Size** | — |
+| **📊 Commits** | 1+ |
+| **🕒 Last Active** | today (15 Dec 2026) |
 | **🔐 Visibility** | 🔓 Public |
 
 ### ✅ Completed / Previous Projects
 
 | Project | Description | Language | Stars | Last Pushed |
 |---------|-------------|----------|-------|-------------|
+| [CityReportFix](https://github.com/Binary-1001/CityReportFix) | Cityreportfix project | Python | ⭐ 0 | 20 Sep 2026 |
 | [Data-Engineering-Capstone-Project](https://github.com/Binary-1001/Data-Engineering-Capstone-Project) | A data engineering / science project | Python | ⭐ 0 | 01 Sep 2026 |
 | [Brownfields-robot-worlds](https://github.com/Binary-1001/Brownfields-robot-worlds) | Brownfields Robot Worlds project | Java | ⭐ 0 | 01 Sep 2026 |
 | [Dockerised-ETL-Pipeline](https://github.com/Binary-1001/Dockerised-ETL-Pipeline) | An ETL data pipeline | Python | ⭐ 0 | 27 Apr 2026 |
 | [Number-Guessing-Game](https://github.com/Binary-1001/Number-Guessing-Game) | An interactive game project | Python | ⭐ 0 | 27 Mar 2026 |
-| [To-Do-List-Application](https://github.com/Binary-1001/To-Do-List-Application) | To Do List Application project | Python | ⭐ 0 | 22 Feb 2026 |
 
-<sub>🤖 Auto-updated by GitHub Actions · Last checked: 15 Dec 2026 13:39 UTC</sub>
+<sub>🤖 Auto-updated by GitHub Actions · Last checked: 16 Dec 2026 08:19 UTC</sub>
 
 <!-- PROJECTS:END -->
 
